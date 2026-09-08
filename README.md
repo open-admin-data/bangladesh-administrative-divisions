@@ -15,11 +15,12 @@ Licensed under CC-BY-4.0. Browse the hierarchy through GitHub's folder navigatio
 | Postal Codes | ✅ Included (upazila level) |
 | Formats | JSON, NDJSON, CSV |
 | License | CC-BY-4.0 |
-| Last Updated | 2026-09-02 |
+| Last Updated | 2026-09-08 |
 | Website | [openadmindata.org/bd](https://openadmindata.org/bd/) |
 | API | [openadmindata.org/api/bd](https://openadmindata.org/api/bd/) |
 | Flag | [PNG](https://onlygames.me/flags-png/bd/) · [CDN](https://www.freeflags.org/cdn/) · [CSS](https://www.freeflags.org/css/) · [Collections](https://www.freeflags.org/collections/) |
 | National Anthem | [🎵 Listen & Download Bangladesh National Anthem MP3](https://onlygames.me/national-anthems/bd/) |
+| Statistics | [GDP](https://nationdata.org/gdp/country/bgd) · [Population](https://nationdata.org/population/country/bgd) — via [NationData.org](https://nationdata.org) |
 
 ## Browse by Division
 
